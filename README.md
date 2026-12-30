@@ -18,3 +18,6 @@ Languages: 繁體 / 简体 / English (English lesson text is being translated in
 - `tools/make_data.py` regenerates data from `lessons_zh.json`
 
 Pages: https://spch321-sudo.github.io/321devotion/
+
+## eco1230 321 App 生態系
+- 新增 eco321.js（與互動聖經同一份）：「我的」頁多一張「更多 321 App」卡片（總表來自 bible/apps321.json）。
